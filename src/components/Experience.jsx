@@ -27,7 +27,7 @@ export default function Experience() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-sm font-bold uppercase tracking-widest text-gray-500 mb-16"
+          className="text-md font-bold uppercase tracking-widest text-gray-500 mb-16"
         >
           Experience & Education
         </motion.h2>

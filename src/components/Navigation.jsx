@@ -6,7 +6,7 @@ const navLinks = [
   { name: "Home", href: "#" },
   { name: "About", href: "#about" },
   { name: "Work", href: "#projects" },
-  { name: "Resume", href: "#resume" },
+  // { name: "Resume", href: "#resume" },
 ];
 
 export default function Navigation() {

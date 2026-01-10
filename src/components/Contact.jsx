@@ -13,7 +13,7 @@ export default function Contact() {
           viewport={{ once: true }}
           className="mb-16"
         >
-          <span className="inline-block px-4 py-1.5 rounded-full border border-white/10 bg-white/5 text-xs font-medium text-gray-400 mb-6">
+          <span className="inline-block px-4 py-1.5 rounded-full border border-white/10 bg-white/5 text-md font-medium text-gray-400 mb-6">
             Contact
           </span>
           <h2 className="text-4xl md:text-6xl font-medium tracking-tight text-gray-500">
@@ -104,15 +104,14 @@ export default function Contact() {
               </div>
             </div>
 
-            <div>
+            {/* <div>
               <h3 className="text-gray-500 font-medium mb-4">Contact</h3>
               <a 
                 href="mailto:anisha.z2806@gmail.com" 
                 className="text-xl md:text-2xl font-bold text-white hover:text-gray-300 transition-colors break-words"
               >
-                anisha.z2806@gmail.com
               </a>
-            </div>
+            </div> */}
           </motion.div>
         </div>
       </div>

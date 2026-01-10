@@ -28,9 +28,9 @@ export default function AboutSection() {
         style={{ y, opacity }}
         className="relative max-w-4xl px-6 md:px-20"
       >
-        <span className="text-sm font-bold uppercase tracking-widest text-gray-500 mb-8 block">About Me</span>
+        <span className="text-md font-bold uppercase tracking-widest text-gray-500 mb-8 block">About Me</span>
         <h2 className="text-4xl md:text-6xl font-medium leading-[1.1] tracking-tight text-white">
-          I design and build intelligent software — spanning secure cloud platforms
+          I design and build intelligent software - spanning secure cloud platforms
           and smart energy systems.
         </h2>
 
