@@ -21,9 +21,9 @@ const podiums = [
 
 const hackathons = [
   "Smart India Hackathon (2023 & 2024)",
-  "HyperHack 2023 (UiPath)",
-  "Hacktoberfest 2024",
-  "TNWISE Hackathon 2025",
+  "HyperHack  (UiPath)",
+  "Hacktoberfest ",
+  "TNWISE Hackathon ",
 ];
 
 export default function Education() {
