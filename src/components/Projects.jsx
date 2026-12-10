@@ -11,7 +11,8 @@ const projects = [
       "Implemented semantic search and structured data presentation.",
       "Improved information accessibility for large document collections."
     ],
-    image: "/images/papervista.jpg"
+    image: "/images/papervista.jpg",
+    github: "https://github.com/Anisha2806/PaperVista-End-End-Research-tool"
   },
   {
     title: "Email Spam Classifier",
@@ -33,7 +34,8 @@ const projects = [
       "Implemented role-based access for HR and administrators.",
       "minimized manual errors and streamlined payslip generation."
     ],
-    image: "/images/payroll.jpg"
+    image: "/images/payroll.jpg",
+    github: "https://github.com/Anisha2806/MetazenBlitz_HyperHack2023_Payroll_Automation"
   },
   {
     title: "NewsWire",
@@ -55,7 +57,8 @@ const projects = [
       "Implemented real-time stock monitoring and alerts.",
       "Reduced billing inconsistencies by 40%."
     ],
-    image: "/images/retail shop.jpg"
+    image: "/images/retail shop.jpg",
+    github: "https://github.com/Anisha2806/INVENTORY-MANAGEMENT-SYSTEM"
   },
   {
     title: "Visitor Management System",
@@ -66,22 +69,20 @@ const projects = [
       "Designed a microservices architecture with QR code generation and scanning in an independent QR microservice for check-in/check-out tracking, visit status management, and duplicate scan prevention.",
       "Added document management, NDA handling for vendors, and visitor ID proof storage; tested with JUnit 5 and Mockito."
     ],
-    github: "https://github.com/ZANISHA2806/VMS",
-    repoLabel: "github.com/ZANISHA2806/VMS",
-    year: "2026"
+    image: "/images/vms.jpg",
+    github: "https://github.com/Anisha2806/VMS"
   },
   {
     title: "Movie Booking System",
     impact: "Containerized Ticket Booking & Payment API Platform (2026)",
-    tech: ["Java", "Spring Boot", "MySQL", "Docker"],
+    tech: ["Java", "Spring Boot", "MySQL", "Payment gateway Integation"],
     achievements: [
       "Developed a booking application to browse movies, view show timings, select seats, and book tickets.",
       "Built RESTful APIs in Java and Spring Boot to manage movies, theaters, screens, shows, bookings, and payments, integrating a Mobi Fpx payment gateway to simulate and test payment workflows.",
       "Containerized the Spring Boot application and MySQL database with Docker, configuring Docker networking for inter-container communication."
     ],
-    github: "https://github.com/ZANISHA2806/mobi_fpx-backend",
-    repoLabel: "github.com/ZANISHA2806/mobi_fpx-backend",
-    year: "2026"
+    image: "/images/movie-booking-system.jpg",
+      github: "https://github.com/Anisha2806/mobi_fpx-backend"
   }
 ];
 
@@ -164,20 +165,17 @@ export default function Projects() {
                   ))}
                 </ul>
 
-                {project.github ? (
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-sm font-bold text-white hover:text-brand-purple transition-colors group/link"
-                  >
-                    View on GitHub <FiArrowUpRight className="transition-transform group-hover/link:translate-x-1 group-hover/link:-translate-y-1" />
-                  </a>
-                ) : (
-                  <a href="#" className="inline-flex items-center gap-2 text-sm font-bold text-white hover:text-brand-purple transition-colors group/link">
-                    View Project <FiArrowUpRight className="transition-transform group-hover/link:translate-x-1 group-hover/link:-translate-y-1" />
-                  </a>
-                )}
+               {project.github && (
+  <a
+    href={project.github}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center gap-2 text-sm font-bold text-white hover:text-brand-purple transition-colors group/link"
+  >
+    View on GitHub
+    <FiArrowUpRight className="transition-transform group-hover/link:translate-x-1 group-hover/link:-translate-y-1" />
+  </a>
+)}
               </div>
             </motion.div>
           ))}

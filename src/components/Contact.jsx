@@ -264,9 +264,7 @@ export default function Contact() {
             © {new Date().getFullYear()} Anisha Z. All rights reserved.
           </div>
 
-          <div className="text-xs text-gray-500">
-            Built with React, Three.js &amp; Tailwind CSS
-          </div>
+          
         </footer>
       </div>
     </section>
